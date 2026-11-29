@@ -717,11 +717,12 @@ Long ago, this cloak was a hereditary artifact worn by the abbots of the Monaste
 STATISTICS:
 
 Equipped abilities:
-- Hit Points: +10
-- Attacks per Round: +1 (Monks)
+– Armor Class: +1
+– Hit Points: +10
+– Attacks per Round: +1 (Monks)
 
 Combat abilities:
-- Scarlet Palm: Each successful melee hit with fists has a 25% chance to stun the target for 1 round (save vs. Spell negates)
+– Scarlet Palm: Each successful melee hit with fists has a 25% chance to stun the target for 1 round (save vs. Spell negates)
 
 Weight: 4
 
