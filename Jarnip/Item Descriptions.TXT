@@ -452,7 +452,7 @@ Equipped abilities:
 – Protects against critical hits
 
 Charge abilities:
-– Armor of Faith once per day (casts at character level)
+– Armor of Faith at character level once per day
 
 Weight: 2
 
