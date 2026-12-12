@@ -442,7 +442,7 @@ Price: 12,000 gp
 =======
 
 Helm of the Faithful
-A relic of the Lathanderite church, Helm of the Faithful is said to be imbued with the divine essence of the "Armor of Faith" spell. While the protection it provides may appear modest, any experienced knight will immediately recognize its value, especially on the most perilous journeys.
+A relic of the Lathanderite church, the Helm of the Faithful is said to be imbued with the divine essence of the "Armor of Faith" spell. While the protection it provides may appear modest, any experienced knight will immediately recognize its value, especially on the most perilous journeys.
 
 STATISTICS:
 
