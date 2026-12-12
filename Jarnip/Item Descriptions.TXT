@@ -634,11 +634,11 @@ Weapons such as this two-handed axe were granted to dwarven elders in ancient Am
 STATISTICS:
 
 Equipped abilities:
-- Saving Throws: +1 (+2 for Dwarven Defenders)
-- Physical Damage Resistance: +10% (+20% for Dwarven Defenders)
+– Saving Throws: +1 (+2 for Dwarven Defenders)
+– Physical Damage Resistance: +10% (+20% for Dwarven Defenders)
 
 Combat abilities:
-- Unyielding Assault: Each hit heals the wielder for 5 Hit Points. This effect cannot heal the wielder beyond their maximum Hit Points
+– Crushing Blow: 25% chance on hit the target must save vs. Breath at -4 or suffer 2d12 crushing damage and be stunned for 1 round
 
 THAC0: +4
 Damage: 1d10+4 (slashing)
