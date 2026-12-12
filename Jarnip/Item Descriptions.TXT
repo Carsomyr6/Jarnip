@@ -447,9 +447,12 @@ A relic of the Lathanderite church, Helm of the Faithful is said to be imbued wi
 STATISTICS:
 
 Equipped abilities:
-- Resistance to all damage types: +5% (Paladins and Clerics)
-- Armor Class: +1  
-- Protects against critical hits
+– Resistance to all damage types: +5% (Paladins and Clerics)
+– Armor Class: +1  
+– Protects against critical hits
+
+Charge abilities:
+– Armor of Faith once per day (casts at character level)
 
 Weight: 2
 
