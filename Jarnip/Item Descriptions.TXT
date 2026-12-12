@@ -280,7 +280,7 @@ This bare iron band was the war-helm of one of the barbarian chieftains from the
 STATISTICS:
 
 Equipped abilities:
-- Fire and Cold Resistance: +15%
+- Fire and Cold Resistance: +20%
 - Hit Points: +10
 - Each time the wearer is hit in combat, Slashing, Crushing, and Piercing Damage increases by 3% for 1 round (Barbarians)
 - Protects against critical hits
