@@ -298,11 +298,11 @@ Weight: 20~
 STATISTICS:
 
 Equipped abilities:
-– Movement Rate: +2 (Fighters)
+– Armor Class: +2 (Cavaliers)
 
 Combat abilities:
 – Melee Range: +50% (3 ft. total)
-– On hit: 33% chance to stagger the target in place for 1 round (no save)
+– On hit: 33% chance to stagger the target for 1 round (no save)
 
 THAC0: +2
 Damage: 1d10+2 (slashing or piercing, whichever is better)
