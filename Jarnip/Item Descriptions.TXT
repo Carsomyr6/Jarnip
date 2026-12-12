@@ -163,7 +163,7 @@ Price: 24,000 gp
 ========
 
 Eye of the Storm +3
-This obsidian spear is adorned with the symbol of Talos etched just beneath its head. It likely belonged to a senior Talassan stormlord, as its single swing can summon terrifying thunder and rain. You can feel the air electrifying when you hold this fearsome weapon, but its true wrath is only unleashed in battle.
+This obsidian spear bears the symbol of Talos, etched just beneath its head. It likely belonged to a senior Talassan stormlord, for even a single swing is said to summon terrifying thunder and rain. You can feel the air grow charged when you hold this fearsome weapon, but its true wrath is unleashed only in battle.
 
 STATISTICS:
 
@@ -632,7 +632,7 @@ Price: 24,000 gp
 ========
 
 Pride of Ammarindar +4
-Weapons such as this two-handed axe were granted to dwarven elders in ancient Ammarindar when they were chosen to lead their clans. Its blade is made from mithral steel and adorned with dwarven runes that speak of loyalty toward one's clan and kingdom. The few surviving weapons are exceptionally rare and held in great reverence among the dwarves.
+Weapons such as this two-handed axe were granted to dwarven elders in ancient Ammarindar when they were chosen to lead their clans. Its blade is made of mithral steel and adorned with dwarven runes expressing loyalty to one's clan and kingdom. The few surviving examples are exceptionally rare and held in great reverence among the dwarves.
 
 STATISTICS:
 
