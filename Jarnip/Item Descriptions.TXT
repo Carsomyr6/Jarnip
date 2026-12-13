@@ -760,7 +760,7 @@ Equipped abilities:
 Combat abilities:
 – Dance of Death: On a successful backstab, the target must Save vs. Death at -2 or die (Shadowdancers)
 
-THAC0: +5
+THAC0: +3
 Damage: 1d4+3 (piercing)
 Speed Factor: 0
 Proficiency Type: Dagger
