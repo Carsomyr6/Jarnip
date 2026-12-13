@@ -416,7 +416,7 @@ Equipped abilities:
 – Characters of Good or Neutral alignment are slain upon equipping this sword
 
 Combat abilities:
-– Touch of Terror: On hit, inflicts a -2 penalty to the target's THAC0 and Saving Throws for 2 rounds. This effect does not stack. On each hit, the target must Save vs. Death or become panicked for 3 rounds (Blackguards)
+– Touch of Terror: On hit, inflicts a -2 penalty to the target's THAC0 and Saving Throws for 2 rounds (non-stacking). 15% chance on hit to cause Panic for 3 rounds on a failed Save vs. Death at -2 (Blackguards)
 
 THAC0: +4 
 Damage: 2d4+4 (slashing), +2d4 (fire)
@@ -442,7 +442,7 @@ Equipped abilities:
 
 Combat abilities:
 – Heroic Inspiration: While enraged, increases Critical Hit Chance by 10% and grants an extra attack per round
-– Furious Strikes: On a critical hit, knocks the target backwards
+– Furious Strikes: On a critical hit, knocks the target back
 
 THAC0: +5
 Damage: 1d10+5 (slashing)
