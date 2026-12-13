@@ -350,7 +350,7 @@ Type: One-handed
 Requires:
  17 Strength
 
-Weight: 20
+Weight: 10
 
 Price: 10,000 gp
 
@@ -373,7 +373,7 @@ Type: One-handed
 Requires:
  17 Strength
 
-Weight: 20
+Weight: 10
 
 Price: 10,000 gp
 
