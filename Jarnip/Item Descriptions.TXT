@@ -692,7 +692,8 @@ Scourge of the Sky is said to have originally belonged to an ancient Tuigan hero
 STATISTICS:
 
 Equipped abilities:
-– Visual Range: +3
+– Immunity to Blindness
+– Visual Range: +2
 – Three shots per round (Archers), one shot per round (others)
 
 Combat abilities:
