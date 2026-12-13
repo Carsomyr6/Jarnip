@@ -537,12 +537,13 @@ Requires:
 
 Weight: 4~
 @216  = ~Scourge of the Sky +3~
-@217  = ~Scourge of the Sky is said to have originally belonged to an ancient Tuigan hero who united the fifteen tribes of the Endless Wastes for the first time. Since then, it has passed down through numerous warlords who sought to become the next Khan. Clearly intended only for the most formidable Tuigan archers, this composite longbow is exceptionally sturdy and demands both great strength and skill to wield effectively.
+@217  = ~Eye of the Sky is said to have originally belonged to an ancient Tuigan hero who united the fifteen tribes of the Endless Wastes for the first time. Since then, it has passed through the hands of numerous warlords who sought to become the next Khan. Clearly intended only for the most formidable Tuigan archers, this exceptionally sturdy composite longbow demands both great strength and skill to wield effectively. Its enchantment sharpens the wielder's eyesight, allowing them to shoot distant enemies across the steppe, even at night.
 
 STATISTICS:
 
 Equipped abilities:
 – Immunity to Blindness
+– Visual Range: +2
 – Three shots per round (Archers), one shot per round (others)
 
 Combat abilities:
