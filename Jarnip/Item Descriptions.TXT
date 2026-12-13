@@ -197,7 +197,7 @@ STATISTICS:
 Equipped abilities:
 - Protects against critical hits
 - Armor Class: +3 (Monks)
-- THAC0 and Damage when attacking with fists: +1 (Monks)
+- THAC0 and Damage with fists: +1 (Monks)
 - The wearer is under a permanent state of magical alcohol intoxication. It has no negative impact on Luck or Saving Throws (Monks)
 
 Weight: 3
