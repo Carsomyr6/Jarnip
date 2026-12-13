@@ -693,7 +693,6 @@ STATISTICS:
 
 Equipped abilities:
 – Immunity to Blindness
-– Visual Range: +2
 – Three shots per round (Archers), one shot per round (others)
 
 Combat abilities:
