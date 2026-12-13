@@ -228,7 +228,7 @@ Weight: 1~
 STATISTICS: 
 
 Combat abilities:
-– When Hit Points fall below 50%, the wielder gains +2 THAC0, +2 damage and +5% Critical Hit Chance. When Hit Points fall below 25%, these bonuses increase to +4 THAC0, +4 damage and +10% Critical Hit Chance. When Hit Points fall below 10%, these bonuses increase to +6 THAC0, +6 damage and +15% Critical Hit Chance (Berserkers)
+– When Hit Points fall below 50%, the wielder gains +1 THAC0, +1 damage and +5% Critical Hit Chance. When Hit Points fall below 25%, these bonuses increase to +2 THAC0, +2 damage and +10% Critical Hit Chance. When Hit Points fall below 10%, these bonuses increase to +3 THAC0, +3 damage and +15% Critical Hit Chance (Berserkers)
 
 THAC0: +2
 Damage: 2d4+2 (slashing)
