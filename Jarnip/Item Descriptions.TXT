@@ -340,7 +340,7 @@ This heavy stone hammer once belonged to Korgunth Ironwarden, a dwarven defender
 STATISTICS:
 
 Combat abilities:
-– On hit: 25% chance to reduce the target's Armor Class by 2 for 2 rounds (Dwarven Defenders)
+– On hit: reduces the target's Armor Class by 1 for 2 rounds (Dwarven Defenders)
 
 THAC0: +2
 Damage: 2d4+3 (crushing), extra 2d4+3 vs. goblins, orcs, and giants
